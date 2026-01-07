@@ -20,16 +20,16 @@ backend/.mypy_cache/
 backend/data/          # local JSON storage (profiles/resumes)
 
 # ===============================
-# Node / Next.js (frontend)
+# Node / React (Vite frontend)
 # ===============================
 frontend/node_modules/
-frontend/.next/
-frontend/out/
-frontend/.turbo/
+frontend/dist/
+frontend/.vite/
 frontend/.cache/
 frontend/npm-debug.log*
 frontend/yarn-debug.log*
 frontend/yarn-error.log*
+frontend/pnpm-debug.log*
 
 # ===============================
 # IDE / Editor
